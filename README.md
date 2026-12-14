@@ -162,13 +162,13 @@ Scan the QR code with **Expo Go** on your phone.
 
 ##  Team
 
-| Name | Reg. No. | Role |
+| Name | Role |
 |---|---|---|
-| **Humaira Bibi** ⭐ | 2312420 | Project Lead & RAG Developer |
-| **Rakhi Khatri** | 2312383 | Agent Architect & Planning Agent |
-| **Alvina Jiwani** | 2312357 | CV & Verification Engineer |
-| **Varsha Bai** | 2312389 | Backend & Reward Systems |
-| **Hooria Ali** | 2312419 | UI/UX & Parent Dashboard |
+| **Humaira Bibi** ⭐ | Project Lead & RAG Developer |
+| **Rakhi Khatri** | Agent Architect & Planning Agent |
+| **Alvina Jiwani** | CV & Verification Engineer |
+| **Varsha Bai** | Backend & Reward Systems |
+| **Hooria Ali** | UI/UX & Parent Dashboard |
 
 ---
 
